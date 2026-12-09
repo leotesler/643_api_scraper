@@ -8,7 +8,7 @@ library(rvest)
 library(jsonlite)
 
 # source connection sheet ----
-source("0_connect.R")
+source("scripts/0_connect.R")
 
 # load data ----
 dir.create("data", showWarnings = FALSE)

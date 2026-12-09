@@ -7,7 +7,7 @@ library(rvest)
 library(jsonlite)
 
 # load token ----
-source("0_connect.R")
+source("scripts/0_connect.R")
 
 # sports ----
 sports_url <- "https://api.643charts.com/sports"

@@ -1,0 +1,18 @@
+Package: pbp643
+Title: 6-4-3 Charts Play-by-Play Scraper Tool
+Version: 0.1.0
+Description: Daily game scraper and Shiny app for 6-4-3 Charts college play-by-play data.
+License: MIT
+Imports:
+    dplyr,
+    here,
+    httr,
+    janitor,
+    jsonlite,
+    purrr,
+    rvest,
+    shiny,
+    stringr,
+    tibble,
+    tidyr,
+    tidyverse
