@@ -7,7 +7,7 @@ library(httr)
 library(rvest)
 library(jsonlite)
 
-# source connection sheet ----
+# source connection script ----
 source("scripts/0_connect.R")
 
 # load data ----
